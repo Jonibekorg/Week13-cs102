@@ -6,7 +6,7 @@ void swapInts(int& a, int& b);
 void sortArrayByParityII(int nums[], int n);
 
 int main() {
-    static int nums[1000];
+    static int nums[20000];
     int n;
     if (!(cin >> n)) return 0;
 
