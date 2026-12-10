@@ -1,0 +1,30 @@
+#include <iostream>
+
+using namespace std;
+
+bool checkIfExist(int arr[], int n);
+
+int main() {
+    static int arr[505];
+    int n;
+    if (!(cin >> n)) return 0;
+
+    for (int* p = arr; p != arr + n; p++) {
+        cin >> *p;
+    }
+
+    cout << (checkIfExist(arr, n) ? "true" : "false") << '\n';
+    return 0;
+}
+
+bool checkIfExist(int arr[], int n) {
+    int* end = arr + n;
+    for (int* i = arr; i != end; i++) {
+        for (int* j = arr; j != end; j++) {
+            if (i != j && *i == 2 * (*j)) {
+                return true;
+            }
+        }
+    }
+    return false;
+}
