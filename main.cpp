@@ -1,8 +1,13 @@
 #include <iostream>
+#include <climits>
 
 using namespace std;
 
 void twoLargestTwoSmallest(int a[], int n, int& max1, int& max2, int& min1, int& min2) {
+    max1=INT_MIN;
+    max2=INT_MIN;
+    min1=INT_MAX;
+    min2=INT_MAX;
     for (int* p = a; p != a + n; p++) {
         int val = *p;
         if (val >= max1) {
