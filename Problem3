@@ -8,6 +8,7 @@ void sortArrayByParityII(int nums[], int n);
 int main() {
     static int nums[1000];
     int n;
+    if (!(cin >> n)) return 0;
 
     for (int* p = nums; p != nums + n; p++) {
         cin >> *p;
