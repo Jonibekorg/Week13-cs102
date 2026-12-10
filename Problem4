@@ -4,6 +4,7 @@ using namespace std;
 
 bool checkIfExist(int arr[], int n);
 
+
 int main() {
     static int arr[505];
     int n;
